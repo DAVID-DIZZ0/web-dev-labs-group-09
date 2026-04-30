@@ -18,8 +18,8 @@ We successfully developed a 4-page website consisting of:
 ## Key Features Implemented
 
 - Proper HTML structure:
-  - <!DOCTYPE html>
-  - <html>, <head>, <body>
+  - DOCTYPE html
+  - Html, Head, Body
   - Meta tags and title
 
 - Content elements:
