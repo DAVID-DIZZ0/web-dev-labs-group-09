@@ -19,7 +19,7 @@ We successfully developed a 4-page website consisting of:
 
 - Proper HTML structure:
   - <!DOCTYPE html>
-  - `<html>, <head>, <body>`
+  - <html>, <head>, <body>
   - Meta tags and title
 
 - Content elements:
